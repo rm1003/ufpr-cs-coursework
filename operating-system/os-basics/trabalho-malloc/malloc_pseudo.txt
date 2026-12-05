@@ -1,0 +1,175 @@
+
+void iniciaAlocador () {
+    chama printf
+    brkAtual e topoInicialHeap recebe brk
+}
+
+
+void finalizaAlocador () {
+	syscall com rdi recebendo valor de topoInicialHeap
+}
+
+
+int liberaMem (void *bloco) {
+	void* inicio = topoInicialHeap;
+	void* topo = brkAtual;
+
+	if (inicio == topo) return 0;
+
+
+	bloco -= 16;
+	*bloco = 0;
+	
+	void* atual = inicio;
+	void* tam_temporario;
+	long tam_atual;
+	long tam_total;
+	int contador = 0;
+
+	while (atual != topo) {
+		contador = 0;
+		if (*atual == 0) {
+			inicio = atual;
+			inicio += 8;
+			tam_total = *inicio;
+			inicio += 8;
+			inicio += tam_total;
+			while (inicio != topo) {
+				if (*inicio == 1) {
+					atual += 8;
+
+					tam_total += 16 * contador;
+					*atual = tam_total;
+					atual += 8;
+					atual += tam_total;
+					break;
+				} else {
+					contador++;
+					inicio += 8;
+					tam_total += *inicio;
+					tam_atual = *inicio;
+					inicio += 8;
+					inicio += tam_atual;
+				}
+			}
+		}
+		atual += 8;
+		tam_total = *atual;
+
+		tam_total += 16 * contador;
+		*atual = tam_total;
+		atual += 8;
+		atual += tam_total;
+	}
+
+	return 1;
+}
+
+// Algoritmo
+void *alocaMem (int num_bytes) {
+	int qtd_bytes;
+	void* inicio = topoInicialHeap;
+	void* topo = brkAtual;
+	long tam_anterior;
+	void* ptr_bloco;
+	void *ret;
+	int indicador = 0;
+
+
+	while (inicio != topo) {
+		long tam;
+		if (*inicio == 0) {
+			inicio += 8;
+			tam = *inicio;
+			if (num_bytes <= tam) {
+				if (indicador == 0) {
+					indicador = 1;
+					tam_anterior = tam;
+					ptr_bloco = inicio - 8;
+				} else {
+					if (tam_anterior > tam) {
+						tam_anterior = tam;
+						ptr_bloco = inicio - 8;
+					}
+				}
+			}
+		} else {
+			inicio += 8;
+			tam = *inicio;
+		}
+		inicio += 8;
+		inicio += tam;
+	}
+
+
+	// teto de num_bytes / 4096
+	if (indicador == 0) {
+		qtd_bytes = (num_bytes / 4096) + 1;
+		qtd_bytes *= 4096; // qtd de blocos
+		void* aux = brkAtual;
+		// syscall atualizando brk com tamanho qtd_bytes
+		long resto = qtd_bytes - num_bytes;
+		*aux = 1;
+		aux += 8;
+		if (resto <= 32) {
+			*aux = qtd_bytes;
+			aux += 8;
+			ret = aux;
+		} else {
+			*aux = num_bytes;
+			aux += 8;
+			ret = aux;
+			aux += num_bytes;
+			*aux = 0;
+			aux += 8;
+			*aux = resto - 32;
+		}
+	} else {
+		*ptr_bloco = 1;
+		ptr_bloco += 8;
+		long qtd_bytes = *ptr_bloco;
+		long resto = qtd_bytes - num_bytes;
+		resto += 16;
+		if (resto <= 32) {
+			*ptr_bloco = qtd_bytes;
+			ptr_bloco += 8;
+			ret = ptr_bloco;
+		} else {
+			*ptr_bloco = num_bytes;
+			qtd_bloco += 8;
+			ret = ptr_bloco;
+			ptr_bloco += num_bytes;
+			*ptr_bloco = 0;
+			ptr_bloco += 8;
+			*ptr_bloco = resto - 32;
+		}
+	}
+	return ret;
+}
+
+void imprimiMapa() {
+	void* inicio = topoInicialHeap;
+	void* final = brkAtual;
+	int validacao;
+	int tam, tam_16;
+
+	while (inicio != final) {
+		validacao = *inicio;
+		inicio += 8;
+		tam = *inicio;
+		inicio += 8;
+		inicio += tam;
+		while (tam_16 >= 0) {
+			printf("#");
+		}
+		if (validacao == 0) {
+			char c = '-';
+		} else {
+			char = '+';
+		}
+		while (tam >= 0) {
+			printf("%c", c)
+		}
+	}
+
+}
