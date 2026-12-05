@@ -1,0 +1,51 @@
+@startuml
+title Diagrama de Classes
+
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam BackgroundColor #FFFFFF
+skinparam DefaultFontColor #222222
+skinparam TitleFontColor #111111
+
+skinparam ClassBackgroundColor #F5F5F5
+skinparam ClassHeaderBackgroundColor #E0E0E0
+skinparam ClassBorderColor #666666
+skinparam ClassFontColor #222222
+skinparam ClassAttributeFontColor #333333
+skinparam ClassStereotypeFontColor #555555
+skinparam stereotypeCBackgroundColor #D0D0D0
+
+skinparam PackageBackgroundColor #FAFAFA
+skinparam PackageBorderColor #888888
+skinparam PackageFontColor #333333
+
+skinparam ArrowColor #555555
+skinparam ArrowFontColor #222222
+
+class "index.js" as Index <<module>> {
+  - filename : string
+  - format : string
+}
+
+package "src" {
+  class CidadesHTMLReport {
+    + cidades : Buffer | Object[]
+    --
+    + ler(caminho : string) : void
+    + parse() : void
+    + reportar() : string
+  }
+
+  class CidadesTXTReporter {
+    + cidades : Buffer | Object[]
+    --
+    + ler(caminho : string) : void
+    + parse() : void
+    + reportar() : string
+  }
+}
+
+Index ..> CidadesHTMLReport : (format === 'html')
+Index ..> CidadesTXTReporter : (format === 'txt')
+
+@enduml
