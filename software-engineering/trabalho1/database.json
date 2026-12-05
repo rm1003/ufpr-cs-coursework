@@ -1,0 +1,156 @@
+{
+    "usuarios": [
+        {
+            "usuario_id": "1",
+            "nome": "Ana Dev",
+            "email": "ana@hack.com",
+            "tipo": "PARTICIPANTE"
+        },
+        {
+            "usuario_id": "2",
+            "nome": "Beto Dev",
+            "email": "beto@hack.com",
+            "tipo": "PARTICIPANTE"
+        },
+        {
+            "usuario_id": "3",
+            "nome": "Caio Dev",
+            "email": "caio@hack.com",
+            "tipo": "PARTICIPANTE"
+        },
+        {
+            "usuario_id": "4",
+            "nome": "Mariana Mentor",
+            "email": "mariana@hack.com",
+            "tipo": "MENTOR"
+        },
+        {
+            "usuario_id": "5",
+            "nome": "Julia Jurada",
+            "email": "julia@hack.com",
+            "tipo": "JURADO"
+        },
+        {
+            "usuario_id": "6",
+            "nome": "Joao Jurado",
+            "email": "joao@hack.com",
+            "tipo": "JURADO"
+        },
+        {
+            "usuario_id": "7",
+            "nome": "Carlos Org",
+            "email": "carlos@hack.com",
+            "tipo": "ORGANIZADOR"
+        }
+    ],
+    "hackathons": [
+        {
+            "hackathon_id": "1",
+            "organizador_id": "7",
+            "nome": "Hack 2026",
+            "data_inicio": "20/10/2026 09:00",
+            "data_termino": "22/10/2026 18:00",
+            "max_equipes": 2,
+            "equipes_ids": [
+                "1",
+                "2"
+            ],
+            "projetos_ids": [
+                "1",
+                "2"
+            ]
+        },
+        {
+            "hackathon_id": "2",
+            "organizador_id": "7",
+            "nome": "Teste2",
+            "data_inicio": "12/12/2001",
+            "data_termino": "12/12/2003",
+            "max_equipes": 5,
+            "equipes_ids": [],
+            "projetos_ids": []
+        }
+    ],
+    "equipes": [
+        {
+            "equipe_id": "1",
+            "nome": "Equipe Alpha",
+            "membros_ids": [
+                "2"
+            ]
+        },
+        {
+            "equipe_id": "2",
+            "nome": "Equipe Beta",
+            "membros_ids": [
+                "1"
+            ]
+        },
+        {
+            "equipe_id": "3",
+            "nome": "Equipe Delta",
+            "membros_ids": [
+                "3"
+            ]
+        }
+    ],
+    "projetos": [
+        {
+            "projeto_id": "1",
+            "equipe_id": "1",
+            "hackathon_id": "1",
+            "titulo": "Sistema alpha",
+            "descricao": "IA",
+            "area_tematica": "IA",
+            "pontuacao_final": 9.0,
+            "posicao_ranking": 1
+        },
+        {
+            "projeto_id": "2",
+            "equipe_id": "2",
+            "hackathon_id": "1",
+            "titulo": "App Beta",
+            "descricao": "Fintech",
+            "area_tematica": "Fintech",
+            "pontuacao_final": 7.0,
+            "posicao_ranking": 2
+        }
+    ],
+    "mentorias": [
+        {
+            "mentoria_id": "1",
+            "mentor_id": "4",
+            "equipe_id": "1",
+            "comentario": "Ajustar a arquitetura"
+        },
+        {
+            "mentoria_id": "2",
+            "mentor_id": "4",
+            "equipe_id": "1",
+            "comentario": "Reforcar a apresentacao"
+        }
+    ],
+    "avaliacoes": [
+        {
+            "avaliacao_id": "1",
+            "jurado_id": "5",
+            "projeto_id": "1",
+            "nota": 8.5,
+            "comentario": "Boa proposta"
+        },
+        {
+            "avaliacao_id": "2",
+            "jurado_id": "6",
+            "projeto_id": "1",
+            "nota": 9.5,
+            "comentario": "Excelente"
+        },
+        {
+            "avaliacao_id": "3",
+            "jurado_id": "5",
+            "projeto_id": "2",
+            "nota": 7.0,
+            "comentario": "Projeto simples"
+        }
+    ]
+}
