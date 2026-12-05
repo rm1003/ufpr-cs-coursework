@@ -1,0 +1,5 @@
+#!/bin/bash
+# This script runs a generic Problem A
+# Using 32 threads and OpenMP
+export OMP_NUM_THREADS=48
+OMP_NUM_THREADS=48 ./aco_p

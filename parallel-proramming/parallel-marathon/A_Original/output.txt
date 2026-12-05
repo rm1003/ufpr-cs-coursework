@@ -1,0 +1,22 @@
+Best cost: 8098.4964
+Signature: 2.3000e+06
+
+real	0m5,203s
+user	0m5,170s
+sys	0m0,016s
+
+// com set
+Best cost: 8098.4964
+Signature: 2.3000e+06
+
+real	0m0,809s
+user	0m2,465s
+sys	0m0,021s
+
+// paralelo
+Best cost: 8098.4964
+Signature: 2.3000e+06
+
+real	0m0,708s
+user	0m2,211s
+sys	0m0,012s

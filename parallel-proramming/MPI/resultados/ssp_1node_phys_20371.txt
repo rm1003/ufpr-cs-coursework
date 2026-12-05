@@ -1,0 +1,2872 @@
+make: Nothing to be done for 'all'.
+=== TESTE HÍBRIDO MPI + OpenMP - 1 NÓ (3 núcleos físicos) ===
+Nós alocados: node7
+Início: Mon Nov 24 02:43:02 UTC 2025
+
+==========================================
+MPI: 1 processos, OpenMP: 3 threads/processo
+Total de threads no nó: 3
+==========================================
+
+--- Arquivo: 2.5K ---
+Execução 1 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.169925
+1.172959
+0.003033
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 2 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.168008
+1.171060
+0.003052
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 3 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.177286
+1.180305
+0.003019
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 4 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.169699
+1.172773
+0.003074
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 5 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.173091
+1.176098
+0.003007
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 6 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.168966
+1.171972
+0.003006
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 7 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.170875
+1.173890
+0.003015
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 8 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.159904
+1.162917
+0.003013
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 9 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.169457
+1.172508
+0.003051
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 10 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.183792
+1.186855
+0.003063
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 11 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.175886
+1.178941
+0.003056
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 12 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.167514
+1.170597
+0.003083
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 13 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.168334
+1.171416
+0.003082
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 14 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.167414
+1.170487
+0.003072
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 15 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.168649
+1.171720
+0.003071
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 16 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.184489
+1.187563
+0.003075
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 17 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.180271
+1.183339
+0.003068
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 18 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.170388
+1.173436
+0.003048
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 19 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.168297
+1.171346
+0.003049
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 20 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.166782
+1.169824
+0.003042
+✓ Sucesso - 1 processos, 3 threads
+---
+
+--- Arquivo: 5K ---
+Execução 1 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.589565
+4.595564
+0.005999
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 2 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.632717
+4.638669
+0.005952
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 3 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.595606
+4.601654
+0.006047
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 4 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.572601
+4.578580
+0.005979
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 5 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.598537
+4.604506
+0.005969
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 6 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.582036
+4.588011
+0.005975
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 7 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.593825
+4.599774
+0.005950
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 8 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.592512
+4.598469
+0.005957
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 9 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.580612
+4.586608
+0.005997
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 10 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.578882
+4.584868
+0.005986
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 11 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.575062
+4.581027
+0.005965
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 12 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.611649
+4.617619
+0.005969
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 13 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.583007
+4.588980
+0.005973
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 14 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.582614
+4.588579
+0.005965
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 15 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.583832
+4.589792
+0.005960
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 16 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.593862
+4.599821
+0.005959
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 17 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.582374
+4.588338
+0.005963
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 18 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.602051
+4.608034
+0.005983
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 19 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.593740
+4.599723
+0.005983
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 20 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.577690
+4.583657
+0.005967
+✓ Sucesso - 1 processos, 3 threads
+---
+
+--- Arquivo: 10K ---
+Execução 1 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+17.865045
+17.876964
+0.011919
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 2 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+18.059945
+18.071826
+0.011881
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 3 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+18.035535
+18.047568
+0.012033
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 4 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+18.073021
+18.108020
+0.034999
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 5 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+17.997160
+18.009296
+0.012136
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 6 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+18.019970
+18.031926
+0.011956
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 7 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+17.923712
+17.935555
+0.011843
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 8 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+18.011801
+18.023687
+0.011886
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 9 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+18.032859
+18.044780
+0.011921
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 10 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+17.996392
+18.008297
+0.011905
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 11 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+18.026314
+18.038180
+0.011866
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 12 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+18.040510
+18.052697
+0.012187
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 13 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+17.997940
+18.010043
+0.012103
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 14 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+17.959965
+17.971843
+0.011878
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 15 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+17.981898
+17.993788
+0.011890
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 16 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+18.063845
+18.075778
+0.011933
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 17 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+18.001685
+18.013845
+0.012160
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 18 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+17.844641
+17.856752
+0.012111
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 19 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+18.041415
+18.053401
+0.011986
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 20 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+18.024748
+18.036621
+0.011874
+✓ Sucesso - 1 processos, 3 threads
+---
+
+--- Arquivo: 20K ---
+Execução 1 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+73.804582
+73.828742
+0.024160
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 2 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+73.749284
+73.773112
+0.023827
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 3 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+73.398141
+73.421949
+0.023808
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 4 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+73.950937
+73.976463
+0.025526
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 5 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+73.730909
+73.755132
+0.024223
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 6 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+73.902208
+73.926083
+0.023875
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 7 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+73.649812
+73.673678
+0.023866
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 8 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+73.743010
+73.768986
+0.025977
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 9 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+73.559772
+73.583456
+0.023685
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 10 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+73.151139
+73.175136
+0.023998
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 11 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+73.817476
+73.841426
+0.023950
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 12 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+73.557343
+73.583297
+0.025954
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 13 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+73.709130
+73.733231
+0.024101
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 14 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+74.029682
+74.053746
+0.024064
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 15 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+73.739331
+73.763080
+0.023749
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 16 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+73.632943
+73.657226
+0.024282
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 17 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+73.658360
+73.682196
+0.023837
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 18 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+73.803578
+73.827680
+0.024102
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 19 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+73.900234
+73.924040
+0.023806
+✓ Sucesso - 1 processos, 3 threads
+---
+Execução 20 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+73.702114
+73.726014
+0.023900
+✓ Sucesso - 1 processos, 3 threads
+---
+
+==========================================
+MPI: 3 processos, OpenMP: 1 threads/processo
+Total de threads no nó: 3
+==========================================
+
+--- Arquivo: 2.5K ---
+Execução 1 de 20:
+Comando: mpirun -np 3 ./ssp < input/2.5K.txt
+1.476788
+1.489110
+0.012322
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 2 de 20:
+Comando: mpirun -np 3 ./ssp < input/2.5K.txt
+1.428806
+1.441495
+0.012689
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 3 de 20:
+Comando: mpirun -np 3 ./ssp < input/2.5K.txt
+1.424790
+1.437112
+0.012322
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 4 de 20:
+Comando: mpirun -np 3 ./ssp < input/2.5K.txt
+1.260496
+1.272651
+0.012155
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 5 de 20:
+Comando: mpirun -np 3 ./ssp < input/2.5K.txt
+1.470003
+1.691269
+0.221265
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 6 de 20:
+Comando: mpirun -np 3 ./ssp < input/2.5K.txt
+1.394594
+1.614883
+0.220289
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 7 de 20:
+Comando: mpirun -np 3 ./ssp < input/2.5K.txt
+1.274076
+1.283844
+0.009768
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 8 de 20:
+Comando: mpirun -np 3 ./ssp < input/2.5K.txt
+1.285501
+1.297670
+0.012169
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 9 de 20:
+Comando: mpirun -np 3 ./ssp < input/2.5K.txt
+1.426932
+1.440092
+0.013160
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 10 de 20:
+Comando: mpirun -np 3 ./ssp < input/2.5K.txt
+1.457132
+1.469316
+0.012184
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 11 de 20:
+Comando: mpirun -np 3 ./ssp < input/2.5K.txt
+1.378222
+1.390956
+0.012735
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 12 de 20:
+Comando: mpirun -np 3 ./ssp < input/2.5K.txt
+1.229226
+1.449816
+0.220590
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 13 de 20:
+Comando: mpirun -np 3 ./ssp < input/2.5K.txt
+1.390069
+1.397658
+0.007589
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 14 de 20:
+Comando: mpirun -np 3 ./ssp < input/2.5K.txt
+1.350749
+1.362860
+0.012112
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 15 de 20:
+Comando: mpirun -np 3 ./ssp < input/2.5K.txt
+1.266373
+1.453632
+0.187259
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 16 de 20:
+Comando: mpirun -np 3 ./ssp < input/2.5K.txt
+1.303764
+1.522188
+0.218424
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 17 de 20:
+Comando: mpirun -np 3 ./ssp < input/2.5K.txt
+1.418078
+1.621337
+0.203259
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 18 de 20:
+Comando: mpirun -np 3 ./ssp < input/2.5K.txt
+1.359403
+1.579680
+0.220277
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 19 de 20:
+Comando: mpirun -np 3 ./ssp < input/2.5K.txt
+1.392966
+1.609993
+0.217027
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 20 de 20:
+Comando: mpirun -np 3 ./ssp < input/2.5K.txt
+1.469720
+1.482676
+0.012956
+✓ Sucesso - 3 processos, 1 threads
+---
+
+--- Arquivo: 5K ---
+Execução 1 de 20:
+Comando: mpirun -np 3 ./ssp < input/5K.txt
+5.922153
+6.148994
+0.226841
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 2 de 20:
+Comando: mpirun -np 3 ./ssp < input/5K.txt
+5.280633
+5.299009
+0.018376
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 3 de 20:
+Comando: mpirun -np 3 ./ssp < input/5K.txt
+5.113285
+5.132719
+0.019434
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 4 de 20:
+Comando: mpirun -np 3 ./ssp < input/5K.txt
+5.914028
+6.124876
+0.210849
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 5 de 20:
+Comando: mpirun -np 3 ./ssp < input/5K.txt
+5.835186
+5.854949
+0.019764
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 6 de 20:
+Comando: mpirun -np 3 ./ssp < input/5K.txt
+5.111322
+5.328223
+0.216900
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 7 de 20:
+Comando: mpirun -np 3 ./ssp < input/5K.txt
+5.900781
+5.920440
+0.019658
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 8 de 20:
+Comando: mpirun -np 3 ./ssp < input/5K.txt
+5.917326
+5.936541
+0.019215
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 9 de 20:
+Comando: mpirun -np 3 ./ssp < input/5K.txt
+5.047328
+5.066997
+0.019669
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 10 de 20:
+Comando: mpirun -np 3 ./ssp < input/5K.txt
+5.008038
+5.030707
+0.022670
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 11 de 20:
+Comando: mpirun -np 3 ./ssp < input/5K.txt
+5.896923
+5.916450
+0.019528
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 12 de 20:
+Comando: mpirun -np 3 ./ssp < input/5K.txt
+5.885467
+5.907680
+0.022213
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 13 de 20:
+Comando: mpirun -np 3 ./ssp < input/5K.txt
+5.930273
+5.949382
+0.019110
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 14 de 20:
+Comando: mpirun -np 3 ./ssp < input/5K.txt
+5.759988
+5.982681
+0.222694
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 15 de 20:
+Comando: mpirun -np 3 ./ssp < input/5K.txt
+5.948052
+5.968608
+0.020556
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 16 de 20:
+Comando: mpirun -np 3 ./ssp < input/5K.txt
+5.083456
+5.103895
+0.020439
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 17 de 20:
+Comando: mpirun -np 3 ./ssp < input/5K.txt
+5.936647
+5.959012
+0.022365
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 18 de 20:
+Comando: mpirun -np 3 ./ssp < input/5K.txt
+5.894451
+6.115687
+0.221236
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 19 de 20:
+Comando: mpirun -np 3 ./ssp < input/5K.txt
+5.392070
+5.414191
+0.022121
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 20 de 20:
+Comando: mpirun -np 3 ./ssp < input/5K.txt
+5.897616
+6.119307
+0.221691
+✓ Sucesso - 3 processos, 1 threads
+---
+
+--- Arquivo: 10K ---
+Execução 1 de 20:
+Comando: mpirun -np 3 ./ssp < input/10K.txt
+23.402750
+23.631739
+0.228988
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 2 de 20:
+Comando: mpirun -np 3 ./ssp < input/10K.txt
+23.339074
+23.376782
+0.037708
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 3 de 20:
+Comando: mpirun -np 3 ./ssp < input/10K.txt
+20.433358
+20.472430
+0.039072
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 4 de 20:
+Comando: mpirun -np 3 ./ssp < input/10K.txt
+23.384028
+23.428039
+0.044011
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 5 de 20:
+Comando: mpirun -np 3 ./ssp < input/10K.txt
+23.514938
+23.557173
+0.042235
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 6 de 20:
+Comando: mpirun -np 3 ./ssp < input/10K.txt
+23.585964
+23.818212
+0.232248
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 7 de 20:
+Comando: mpirun -np 3 ./ssp < input/10K.txt
+23.340680
+23.569874
+0.229194
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 8 de 20:
+Comando: mpirun -np 3 ./ssp < input/10K.txt
+20.550984
+20.593216
+0.042232
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 9 de 20:
+Comando: mpirun -np 3 ./ssp < input/10K.txt
+17.227168
+17.450201
+0.223034
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 10 de 20:
+Comando: mpirun -np 3 ./ssp < input/10K.txt
+23.562888
+23.606084
+0.043196
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 11 de 20:
+Comando: mpirun -np 3 ./ssp < input/10K.txt
+20.745834
+20.787664
+0.041830
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 12 de 20:
+Comando: mpirun -np 3 ./ssp < input/10K.txt
+23.388432
+23.430417
+0.041985
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 13 de 20:
+Comando: mpirun -np 3 ./ssp < input/10K.txt
+23.605068
+23.843312
+0.238244
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 14 de 20:
+Comando: mpirun -np 3 ./ssp < input/10K.txt
+23.535611
+23.581351
+0.045740
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 15 de 20:
+Comando: mpirun -np 3 ./ssp < input/10K.txt
+23.563598
+23.807349
+0.243751
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 16 de 20:
+Comando: mpirun -np 3 ./ssp < input/10K.txt
+23.687411
+23.730018
+0.042607
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 17 de 20:
+Comando: mpirun -np 3 ./ssp < input/10K.txt
+23.745611
+23.989397
+0.243786
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 18 de 20:
+Comando: mpirun -np 3 ./ssp < input/10K.txt
+20.001587
+20.038894
+0.037307
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 19 de 20:
+Comando: mpirun -np 3 ./ssp < input/10K.txt
+20.116466
+20.158077
+0.041611
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 20 de 20:
+Comando: mpirun -np 3 ./ssp < input/10K.txt
+23.633076
+23.674992
+0.041917
+✓ Sucesso - 3 processos, 1 threads
+---
+
+--- Arquivo: 20K ---
+Execução 1 de 20:
+Comando: mpirun -np 3 ./ssp < input/20K.txt
+82.964523
+83.048247
+0.083724
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 2 de 20:
+Comando: mpirun -np 3 ./ssp < input/20K.txt
+82.160172
+82.238282
+0.078110
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 3 de 20:
+Comando: mpirun -np 3 ./ssp < input/20K.txt
+96.425768
+96.513000
+0.087233
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 4 de 20:
+Comando: mpirun -np 3 ./ssp < input/20K.txt
+96.495863
+96.570139
+0.074276
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 5 de 20:
+Comando: mpirun -np 3 ./ssp < input/20K.txt
+84.634511
+84.878573
+0.244062
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 6 de 20:
+Comando: mpirun -np 3 ./ssp < input/20K.txt
+96.488250
+96.568710
+0.080459
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 7 de 20:
+Comando: mpirun -np 3 ./ssp < input/20K.txt
+96.787792
+96.872041
+0.084249
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 8 de 20:
+Comando: mpirun -np 3 ./ssp < input/20K.txt
+98.547836
+98.635168
+0.087332
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 9 de 20:
+Comando: mpirun -np 3 ./ssp < input/20K.txt
+95.794474
+96.068116
+0.273642
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 10 de 20:
+Comando: mpirun -np 3 ./ssp < input/20K.txt
+96.544401
+96.622565
+0.078164
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 11 de 20:
+Comando: mpirun -np 3 ./ssp < input/20K.txt
+96.216204
+96.454716
+0.238512
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 12 de 20:
+Comando: mpirun -np 3 ./ssp < input/20K.txt
+96.442957
+96.530984
+0.088027
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 13 de 20:
+Comando: mpirun -np 3 ./ssp < input/20K.txt
+85.817500
+86.028767
+0.211268
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 14 de 20:
+Comando: mpirun -np 3 ./ssp < input/20K.txt
+95.986658
+96.253848
+0.267190
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 15 de 20:
+Comando: mpirun -np 3 ./ssp < input/20K.txt
+96.597650
+96.680925
+0.083275
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 16 de 20:
+Comando: mpirun -np 3 ./ssp < input/20K.txt
+96.623055
+96.696414
+0.073359
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 17 de 20:
+Comando: mpirun -np 3 ./ssp < input/20K.txt
+82.533510
+82.607800
+0.074290
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 18 de 20:
+Comando: mpirun -np 3 ./ssp < input/20K.txt
+84.621584
+84.894617
+0.273033
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 19 de 20:
+Comando: mpirun -np 3 ./ssp < input/20K.txt
+84.553453
+84.794813
+0.241360
+✓ Sucesso - 3 processos, 1 threads
+---
+Execução 20 de 20:
+Comando: mpirun -np 3 ./ssp < input/20K.txt
+95.953224
+96.164407
+0.211183
+✓ Sucesso - 3 processos, 1 threads
+---
+
+==========================================
+MPI: 1 processos, OpenMP: 2 threads/processo
+Total de threads no nó: 2
+==========================================
+
+--- Arquivo: 2.5K ---
+Execução 1 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.117188
+1.120254
+0.003066
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 2 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.138771
+1.141968
+0.003197
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 3 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.143554
+1.146613
+0.003059
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 4 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.154694
+1.157769
+0.003075
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 5 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.148456
+1.151504
+0.003049
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 6 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.147053
+1.150100
+0.003047
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 7 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.146574
+1.149621
+0.003047
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 8 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.146555
+1.149617
+0.003062
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 9 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.146375
+1.149437
+0.003062
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 10 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.154520
+1.157560
+0.003040
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 11 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.149992
+1.153056
+0.003064
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 12 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.145891
+1.148957
+0.003066
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 13 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.141697
+1.144747
+0.003051
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 14 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.148980
+1.152099
+0.003119
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 15 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.147212
+1.150267
+0.003055
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 16 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.142440
+1.145492
+0.003052
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 17 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.156300
+1.159396
+0.003097
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 18 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.145953
+1.149051
+0.003099
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 19 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.137029
+1.140094
+0.003065
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 20 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.145947
+1.148998
+0.003051
+✓ Sucesso - 1 processos, 2 threads
+---
+
+--- Arquivo: 5K ---
+Execução 1 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.552876
+4.558907
+0.006031
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 2 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.538229
+4.544182
+0.005953
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 3 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.540439
+4.546396
+0.005957
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 4 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.553952
+4.560394
+0.006443
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 5 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.546517
+4.552644
+0.006126
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 6 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.572211
+4.578178
+0.005967
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 7 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.533311
+4.539307
+0.005996
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 8 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.549113
+4.555096
+0.005984
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 9 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.522767
+4.528760
+0.005993
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 10 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.559641
+4.565602
+0.005961
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 11 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.553208
+4.559208
+0.006000
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 12 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.561865
+4.567855
+0.005990
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 13 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.555655
+4.561661
+0.006007
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 14 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.511119
+4.517102
+0.005983
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 15 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.544860
+4.550862
+0.006002
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 16 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.557873
+4.564035
+0.006162
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 17 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.536781
+4.543199
+0.006417
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 18 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.531947
+4.538038
+0.006091
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 19 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.552580
+4.558570
+0.005990
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 20 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.534684
+4.540654
+0.005969
+✓ Sucesso - 1 processos, 2 threads
+---
+
+--- Arquivo: 10K ---
+Execução 1 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+17.792815
+17.804859
+0.012044
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 2 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+17.785676
+17.797667
+0.011992
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 3 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+17.964231
+17.976240
+0.012008
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 4 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+17.921133
+17.933242
+0.012109
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 5 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+17.981615
+17.993744
+0.012129
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 6 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+17.898738
+17.910716
+0.011978
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 7 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+17.870845
+17.882765
+0.011920
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 8 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+17.940088
+17.952412
+0.012324
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 9 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+17.912728
+17.924598
+0.011870
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 10 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+18.008892
+18.020991
+0.012099
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 11 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+17.870081
+17.882082
+0.012001
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 12 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+17.949954
+17.961830
+0.011876
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 13 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+17.915195
+17.927193
+0.011998
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 14 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+17.895654
+17.907527
+0.011873
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 15 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+17.957766
+17.969630
+0.011864
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 16 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+17.878514
+17.890421
+0.011907
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 17 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+18.218334
+18.230434
+0.012100
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 18 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+17.399125
+17.411250
+0.012125
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 19 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+17.814522
+17.826390
+0.011869
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 20 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+17.919433
+17.931421
+0.011988
+✓ Sucesso - 1 processos, 2 threads
+---
+
+--- Arquivo: 20K ---
+Execução 1 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+73.581654
+73.605423
+0.023769
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 2 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+73.990493
+74.014555
+0.024062
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 3 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+73.405726
+73.429632
+0.023906
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 4 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+73.561422
+73.585330
+0.023908
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 5 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+73.568362
+73.592052
+0.023690
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 6 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+73.572979
+73.596775
+0.023796
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 7 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+73.257110
+73.280855
+0.023745
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 8 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+73.261626
+73.285330
+0.023704
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 9 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+72.882460
+72.906576
+0.024116
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 10 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+73.628373
+73.652266
+0.023894
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 11 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+73.469860
+73.493574
+0.023715
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 12 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+73.677680
+73.701380
+0.023700
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 13 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+73.505209
+73.528944
+0.023736
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 14 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+73.667146
+73.691354
+0.024208
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 15 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+73.613559
+73.637532
+0.023973
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 16 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+73.714684
+73.738796
+0.024112
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 17 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+73.383517
+73.407240
+0.023723
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 18 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+73.526895
+73.552392
+0.025497
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 19 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+73.525550
+73.549736
+0.024186
+✓ Sucesso - 1 processos, 2 threads
+---
+Execução 20 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+73.584458
+73.608310
+0.023853
+✓ Sucesso - 1 processos, 2 threads
+---
+
+==========================================
+MPI: 2 processos, OpenMP: 1 threads/processo
+Total de threads no nó: 2
+==========================================
+
+--- Arquivo: 2.5K ---
+Execução 1 de 20:
+Comando: mpirun -np 2 ./ssp < input/2.5K.txt
+1.438423
+1.443089
+0.004666
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 2 de 20:
+Comando: mpirun -np 2 ./ssp < input/2.5K.txt
+1.449620
+1.454275
+0.004655
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 3 de 20:
+Comando: mpirun -np 2 ./ssp < input/2.5K.txt
+1.441818
+1.446490
+0.004672
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 4 de 20:
+Comando: mpirun -np 2 ./ssp < input/2.5K.txt
+1.447038
+1.451847
+0.004810
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 5 de 20:
+Comando: mpirun -np 2 ./ssp < input/2.5K.txt
+1.451857
+1.457058
+0.005201
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 6 de 20:
+Comando: mpirun -np 2 ./ssp < input/2.5K.txt
+1.438509
+1.443173
+0.004664
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 7 de 20:
+Comando: mpirun -np 2 ./ssp < input/2.5K.txt
+1.440950
+1.445577
+0.004627
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 8 de 20:
+Comando: mpirun -np 2 ./ssp < input/2.5K.txt
+1.034803
+1.039446
+0.004643
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 9 de 20:
+Comando: mpirun -np 2 ./ssp < input/2.5K.txt
+1.441662
+1.446245
+0.004583
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 10 de 20:
+Comando: mpirun -np 2 ./ssp < input/2.5K.txt
+1.439085
+1.443740
+0.004655
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 11 de 20:
+Comando: mpirun -np 2 ./ssp < input/2.5K.txt
+1.444951
+1.449560
+0.004609
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 12 de 20:
+Comando: mpirun -np 2 ./ssp < input/2.5K.txt
+1.439739
+1.444379
+0.004640
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 13 de 20:
+Comando: mpirun -np 2 ./ssp < input/2.5K.txt
+1.443797
+1.448399
+0.004602
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 14 de 20:
+Comando: mpirun -np 2 ./ssp < input/2.5K.txt
+1.448215
+1.452908
+0.004693
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 15 de 20:
+Comando: mpirun -np 2 ./ssp < input/2.5K.txt
+1.438615
+1.443273
+0.004658
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 16 de 20:
+Comando: mpirun -np 2 ./ssp < input/2.5K.txt
+1.453389
+1.458114
+0.004725
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 17 de 20:
+Comando: mpirun -np 2 ./ssp < input/2.5K.txt
+1.451615
+1.456298
+0.004684
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 18 de 20:
+Comando: mpirun -np 2 ./ssp < input/2.5K.txt
+1.439345
+1.443918
+0.004573
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 19 de 20:
+Comando: mpirun -np 2 ./ssp < input/2.5K.txt
+1.444748
+1.449438
+0.004690
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 20 de 20:
+Comando: mpirun -np 2 ./ssp < input/2.5K.txt
+1.441185
+1.445879
+0.004695
+✓ Sucesso - 2 processos, 1 threads
+---
+
+--- Arquivo: 5K ---
+Execução 1 de 20:
+Comando: mpirun -np 2 ./ssp < input/5K.txt
+5.758384
+5.767435
+0.009051
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 2 de 20:
+Comando: mpirun -np 2 ./ssp < input/5K.txt
+5.746378
+5.755537
+0.009159
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 3 de 20:
+Comando: mpirun -np 2 ./ssp < input/5K.txt
+5.762067
+5.771619
+0.009552
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 4 de 20:
+Comando: mpirun -np 2 ./ssp < input/5K.txt
+5.757262
+5.766458
+0.009196
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 5 de 20:
+Comando: mpirun -np 2 ./ssp < input/5K.txt
+5.741239
+5.750223
+0.008984
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 6 de 20:
+Comando: mpirun -np 2 ./ssp < input/5K.txt
+5.761377
+5.770524
+0.009147
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 7 de 20:
+Comando: mpirun -np 2 ./ssp < input/5K.txt
+5.781912
+5.791045
+0.009133
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 8 de 20:
+Comando: mpirun -np 2 ./ssp < input/5K.txt
+5.803437
+5.812506
+0.009068
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 9 de 20:
+Comando: mpirun -np 2 ./ssp < input/5K.txt
+5.748824
+5.758061
+0.009236
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 10 de 20:
+Comando: mpirun -np 2 ./ssp < input/5K.txt
+5.755175
+5.764087
+0.008913
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 11 de 20:
+Comando: mpirun -np 2 ./ssp < input/5K.txt
+5.776737
+5.785741
+0.009004
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 12 de 20:
+Comando: mpirun -np 2 ./ssp < input/5K.txt
+5.750506
+5.759732
+0.009226
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 13 de 20:
+Comando: mpirun -np 2 ./ssp < input/5K.txt
+5.762770
+5.771901
+0.009131
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 14 de 20:
+Comando: mpirun -np 2 ./ssp < input/5K.txt
+5.755497
+5.764594
+0.009097
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 15 de 20:
+Comando: mpirun -np 2 ./ssp < input/5K.txt
+5.774477
+5.783595
+0.009117
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 16 de 20:
+Comando: mpirun -np 2 ./ssp < input/5K.txt
+5.855934
+5.865037
+0.009104
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 17 de 20:
+Comando: mpirun -np 2 ./ssp < input/5K.txt
+4.176815
+4.186014
+0.009200
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 18 de 20:
+Comando: mpirun -np 2 ./ssp < input/5K.txt
+5.764113
+5.773361
+0.009249
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 19 de 20:
+Comando: mpirun -np 2 ./ssp < input/5K.txt
+5.753403
+5.762455
+0.009052
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 20 de 20:
+Comando: mpirun -np 2 ./ssp < input/5K.txt
+5.778812
+5.788024
+0.009211
+✓ Sucesso - 2 processos, 1 threads
+---
+
+--- Arquivo: 10K ---
+Execução 1 de 20:
+Comando: mpirun -np 2 ./ssp < input/10K.txt
+22.889676
+22.907690
+0.018015
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 2 de 20:
+Comando: mpirun -np 2 ./ssp < input/10K.txt
+22.904111
+22.922123
+0.018012
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 3 de 20:
+Comando: mpirun -np 2 ./ssp < input/10K.txt
+22.894404
+22.912310
+0.017906
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 4 de 20:
+Comando: mpirun -np 2 ./ssp < input/10K.txt
+22.933232
+22.951389
+0.018157
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 5 de 20:
+Comando: mpirun -np 2 ./ssp < input/10K.txt
+22.900005
+22.918135
+0.018130
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 6 de 20:
+Comando: mpirun -np 2 ./ssp < input/10K.txt
+16.667275
+16.685231
+0.017957
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 7 de 20:
+Comando: mpirun -np 2 ./ssp < input/10K.txt
+16.484286
+16.502359
+0.018073
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 8 de 20:
+Comando: mpirun -np 2 ./ssp < input/10K.txt
+22.887050
+22.904773
+0.017723
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 9 de 20:
+Comando: mpirun -np 2 ./ssp < input/10K.txt
+22.906342
+22.924375
+0.018032
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 10 de 20:
+Comando: mpirun -np 2 ./ssp < input/10K.txt
+22.933637
+22.951530
+0.017893
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 11 de 20:
+Comando: mpirun -np 2 ./ssp < input/10K.txt
+16.601553
+16.619542
+0.017989
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 12 de 20:
+Comando: mpirun -np 2 ./ssp < input/10K.txt
+22.887839
+22.905826
+0.017987
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 13 de 20:
+Comando: mpirun -np 2 ./ssp < input/10K.txt
+16.625523
+16.643491
+0.017969
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 14 de 20:
+Comando: mpirun -np 2 ./ssp < input/10K.txt
+22.901332
+22.919259
+0.017927
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 15 de 20:
+Comando: mpirun -np 2 ./ssp < input/10K.txt
+23.078375
+23.096398
+0.018023
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 16 de 20:
+Comando: mpirun -np 2 ./ssp < input/10K.txt
+22.958846
+22.976746
+0.017901
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 17 de 20:
+Comando: mpirun -np 2 ./ssp < input/10K.txt
+22.926646
+22.946585
+0.019940
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 18 de 20:
+Comando: mpirun -np 2 ./ssp < input/10K.txt
+23.025087
+23.043246
+0.018159
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 19 de 20:
+Comando: mpirun -np 2 ./ssp < input/10K.txt
+22.968304
+22.986498
+0.018194
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 20 de 20:
+Comando: mpirun -np 2 ./ssp < input/10K.txt
+22.931675
+22.949714
+0.018039
+✓ Sucesso - 2 processos, 1 threads
+---
+
+--- Arquivo: 20K ---
+Execução 1 de 20:
+Comando: mpirun -np 2 ./ssp < input/20K.txt
+94.748745
+94.785130
+0.036385
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 2 de 20:
+Comando: mpirun -np 2 ./ssp < input/20K.txt
+94.485971
+94.522214
+0.036243
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 3 de 20:
+Comando: mpirun -np 2 ./ssp < input/20K.txt
+69.243383
+69.279637
+0.036254
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 4 de 20:
+Comando: mpirun -np 2 ./ssp < input/20K.txt
+94.573982
+94.610424
+0.036441
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 5 de 20:
+Comando: mpirun -np 2 ./ssp < input/20K.txt
+69.193075
+69.229206
+0.036131
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 6 de 20:
+Comando: mpirun -np 2 ./ssp < input/20K.txt
+94.343787
+94.380016
+0.036229
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 7 de 20:
+Comando: mpirun -np 2 ./ssp < input/20K.txt
+94.016404
+94.052453
+0.036049
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 8 de 20:
+Comando: mpirun -np 2 ./ssp < input/20K.txt
+94.766315
+94.802479
+0.036164
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 9 de 20:
+Comando: mpirun -np 2 ./ssp < input/20K.txt
+94.572459
+94.608568
+0.036109
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 10 de 20:
+Comando: mpirun -np 2 ./ssp < input/20K.txt
+94.493803
+94.529950
+0.036147
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 11 de 20:
+Comando: mpirun -np 2 ./ssp < input/20K.txt
+94.558381
+94.594787
+0.036406
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 12 de 20:
+Comando: mpirun -np 2 ./ssp < input/20K.txt
+93.938294
+93.975350
+0.037056
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 13 de 20:
+Comando: mpirun -np 2 ./ssp < input/20K.txt
+94.439903
+94.475666
+0.035763
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 14 de 20:
+Comando: mpirun -np 2 ./ssp < input/20K.txt
+94.567309
+94.603541
+0.036232
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 15 de 20:
+Comando: mpirun -np 2 ./ssp < input/20K.txt
+93.938043
+93.974057
+0.036014
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 16 de 20:
+Comando: mpirun -np 2 ./ssp < input/20K.txt
+69.175879
+69.211776
+0.035898
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 17 de 20:
+Comando: mpirun -np 2 ./ssp < input/20K.txt
+94.209355
+94.245664
+0.036310
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 18 de 20:
+Comando: mpirun -np 2 ./ssp < input/20K.txt
+94.408589
+94.444620
+0.036031
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 19 de 20:
+Comando: mpirun -np 2 ./ssp < input/20K.txt
+94.654943
+94.691111
+0.036168
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 20 de 20:
+Comando: mpirun -np 2 ./ssp < input/20K.txt
+96.745239
+96.781227
+0.035988
+✓ Sucesso - 2 processos, 1 threads
+---
+
+==========================================
+MPI: 1 processos, OpenMP: 1 threads/processo
+Total de threads no nó: 1
+==========================================
+
+--- Arquivo: 2.5K ---
+Execução 1 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.114059
+1.117120
+0.003060
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 2 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.123315
+1.126368
+0.003053
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 3 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.130802
+1.133866
+0.003064
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 4 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.118937
+1.121988
+0.003051
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 5 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.117266
+1.120325
+0.003059
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 6 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.115347
+1.118399
+0.003053
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 7 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.104916
+1.108029
+0.003113
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 8 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.124353
+1.127489
+0.003136
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 9 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.123544
+1.126612
+0.003068
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 10 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.129446
+1.132526
+0.003080
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 11 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.121398
+1.124436
+0.003038
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 12 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.122198
+1.125242
+0.003044
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 13 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.128960
+1.132013
+0.003053
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 14 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.124743
+1.127805
+0.003063
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 15 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.123574
+1.126631
+0.003057
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 16 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.132198
+1.135267
+0.003069
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 17 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.127456
+1.130513
+0.003057
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 18 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.119239
+1.122302
+0.003063
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 19 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.124699
+1.127751
+0.003052
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 20 de 20:
+Comando: mpirun -np 1 ./ssp < input/2.5K.txt
+1.148563
+1.151620
+0.003058
+✓ Sucesso - 1 processos, 1 threads
+---
+
+--- Arquivo: 5K ---
+Execução 1 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.481401
+4.487375
+0.005974
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 2 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.488840
+4.494831
+0.005991
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 3 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.500986
+4.506955
+0.005969
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 4 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.510871
+4.516848
+0.005977
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 5 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.524970
+4.530943
+0.005973
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 6 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.512448
+4.518418
+0.005971
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 7 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.518970
+4.524967
+0.005998
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 8 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.482004
+4.487967
+0.005963
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 9 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.510564
+4.516551
+0.005987
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 10 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.533886
+4.539867
+0.005981
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 11 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.503706
+4.509684
+0.005978
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 12 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.508202
+4.514179
+0.005978
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 13 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.472225
+4.478290
+0.006065
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 14 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.502868
+4.508835
+0.005967
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 15 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.492578
+4.498561
+0.005983
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 16 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.517066
+4.523038
+0.005972
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 17 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.490910
+4.496877
+0.005966
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 18 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.478766
+4.484736
+0.005970
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 19 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.531247
+4.537220
+0.005973
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 20 de 20:
+Comando: mpirun -np 1 ./ssp < input/5K.txt
+4.508156
+4.514123
+0.005967
+✓ Sucesso - 1 processos, 1 threads
+---
+
+--- Arquivo: 10K ---
+Execução 1 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+17.825920
+17.837913
+0.011993
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 2 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+17.897403
+17.909414
+0.012011
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 3 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+17.907325
+17.919435
+0.012110
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 4 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+17.962446
+17.974341
+0.011896
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 5 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+17.856241
+17.868238
+0.011997
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 6 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+17.822824
+17.834912
+0.012088
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 7 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+17.840958
+17.852850
+0.011892
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 8 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+17.884487
+17.896398
+0.011911
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 9 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+17.911657
+17.923534
+0.011877
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 10 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+17.952490
+17.964333
+0.011843
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 11 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+17.940959
+17.952963
+0.012004
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 12 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+17.859279
+17.871241
+0.011962
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 13 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+18.524839
+18.538496
+0.013657
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 14 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+17.825727
+17.837646
+0.011920
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 15 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+17.822275
+17.834344
+0.012068
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 16 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+17.756604
+17.768897
+0.012293
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 17 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+17.941899
+17.953889
+0.011990
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 18 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+17.843025
+17.854886
+0.011860
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 19 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+17.858692
+17.870742
+0.012050
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 20 de 20:
+Comando: mpirun -np 1 ./ssp < input/10K.txt
+17.865333
+17.877216
+0.011883
+✓ Sucesso - 1 processos, 1 threads
+---
+
+--- Arquivo: 20K ---
+Execução 1 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+73.824878
+73.848694
+0.023816
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 2 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+73.805066
+73.829153
+0.024087
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 3 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+74.161311
+74.185012
+0.023701
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 4 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+74.143891
+74.167691
+0.023800
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 5 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+77.541230
+77.565310
+0.024080
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 6 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+74.132244
+74.156193
+0.023950
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 7 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+74.164870
+74.188707
+0.023837
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 8 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+74.250058
+74.274148
+0.024090
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 9 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+73.994584
+74.018500
+0.023916
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 10 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+74.261343
+74.285403
+0.024061
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 11 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+74.250224
+74.273913
+0.023689
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 12 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+74.020622
+74.044541
+0.023920
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 13 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+74.243993
+74.267729
+0.023736
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 14 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+73.375643
+73.399478
+0.023835
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 15 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+74.185487
+74.209311
+0.023824
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 16 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+74.256069
+74.280150
+0.024081
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 17 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+74.126173
+74.149926
+0.023753
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 18 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+74.149796
+74.173658
+0.023862
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 19 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+73.911113
+73.934817
+0.023704
+✓ Sucesso - 1 processos, 1 threads
+---
+Execução 20 de 20:
+Comando: mpirun -np 1 ./ssp < input/20K.txt
+73.882164
+73.905871
+0.023708
+✓ Sucesso - 1 processos, 1 threads
+---
+
+Fim: Mon Nov 24 05:44:41 UTC 2025
+=== TODOS OS TESTES CONCLUÍDOS ===

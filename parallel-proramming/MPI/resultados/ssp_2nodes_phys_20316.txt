@@ -1,0 +1,2882 @@
+make: Nothing to be done for 'all'.
+=== TESTE HÍBRIDO MPI + OpenMP - 2 NÓS (3 núcleos físicos por nó) ===
+Nós alocados: node[5-6]
+Início: Sun Nov 23 19:11:27 UTC 2025
+
+==========================================
+MPI: 2 processos, OpenMP: 3 threads/processo
+Distribuição: 1 processos por nó
+Total de threads por nó: 3
+Total de threads totais: 6
+==========================================
+
+--- Arquivo: 2.5K ---
+Execução 1 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.072914
+1.104865
+0.031951
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 2 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.065614
+1.097220
+0.031606
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 3 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.066995
+1.098649
+0.031655
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 4 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.078145
+1.110230
+0.032085
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 5 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.069598
+1.101316
+0.031719
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 6 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.067297
+1.098971
+0.031674
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 7 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.067819
+1.099432
+0.031613
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 8 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.066844
+1.098469
+0.031625
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 9 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.069941
+1.102085
+0.032144
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 10 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.081943
+1.113469
+0.031526
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 11 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.067178
+1.098690
+0.031512
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 12 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.067316
+1.098764
+0.031449
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 13 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.073278
+1.104729
+0.031451
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 14 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.068600
+1.100089
+0.031489
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 15 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.065944
+1.097500
+0.031556
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 16 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.079000
+1.110580
+0.031579
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 17 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.068862
+1.100133
+0.031271
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 18 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.067898
+1.099607
+0.031709
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 19 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.079911
+1.111504
+0.031593
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 20 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.069552
+1.101064
+0.031512
+✓ Sucesso - 2 processos, 3 threads
+---
+
+--- Arquivo: 5K ---
+Execução 1 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.187418
+4.230002
+0.042584
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 2 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.192444
+4.235236
+0.042792
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 3 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.213971
+4.256563
+0.042591
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 4 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.185042
+4.227633
+0.042590
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 5 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.191936
+4.234812
+0.042876
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 6 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.178322
+4.220865
+0.042543
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 7 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.223512
+4.266437
+0.042925
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 8 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.214468
+4.257043
+0.042575
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 9 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.191602
+4.234125
+0.042524
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 10 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.207499
+4.250122
+0.042623
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 11 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.173896
+4.216396
+0.042500
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 12 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.203679
+4.246494
+0.042815
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 13 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.187342
+4.230565
+0.043223
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 14 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.194212
+4.236811
+0.042599
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 15 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.184393
+4.226729
+0.042336
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 16 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.200400
+4.243357
+0.042957
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 17 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.190914
+4.234854
+0.043940
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 18 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.194735
+4.237552
+0.042817
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 19 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.184759
+4.227403
+0.042644
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 20 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.199408
+4.241973
+0.042565
+✓ Sucesso - 2 processos, 3 threads
+---
+
+--- Arquivo: 10K ---
+Execução 1 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.551046
+16.626220
+0.075174
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 2 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.508568
+16.585512
+0.076943
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 3 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.542591
+16.617331
+0.074741
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 4 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.504116
+16.580197
+0.076081
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 5 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.484027
+16.559042
+0.075014
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 6 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.489430
+16.564352
+0.074922
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 7 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.474740
+16.549130
+0.074390
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 8 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.560672
+16.635862
+0.075190
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 9 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.531387
+16.607883
+0.076496
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 10 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.431357
+16.506008
+0.074651
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 11 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.515530
+16.590752
+0.075222
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 12 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.495260
+16.570310
+0.075049
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 13 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.513196
+16.586981
+0.073785
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 14 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.507678
+16.582542
+0.074864
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 15 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.491579
+16.567569
+0.075990
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 16 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.486850
+16.563000
+0.076150
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 17 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.495831
+16.570263
+0.074432
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 18 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.498400
+16.573498
+0.075098
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 19 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.523665
+16.598685
+0.075021
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 20 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.475092
+16.549366
+0.074273
+✓ Sucesso - 2 processos, 3 threads
+---
+
+--- Arquivo: 20K ---
+Execução 1 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.481811
+67.610986
+0.129175
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 2 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.634695
+67.764813
+0.130119
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 3 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.635155
+67.766616
+0.131462
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 4 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.599013
+67.731897
+0.132884
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 5 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.579002
+67.710896
+0.131894
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 6 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.680776
+67.812922
+0.132147
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 7 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.568627
+67.698911
+0.130284
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 8 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.440279
+67.574087
+0.133808
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 9 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.377845
+67.510870
+0.133025
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 10 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.579133
+67.710419
+0.131286
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 11 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.762055
+67.894849
+0.132794
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 12 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.478498
+67.611785
+0.133288
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 13 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.630891
+67.760807
+0.129916
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 14 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.617981
+67.749942
+0.131961
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 15 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.584716
+67.713510
+0.128795
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 16 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.563769
+67.693541
+0.129772
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 17 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.546930
+67.680763
+0.133833
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 18 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.720639
+67.850748
+0.130110
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 19 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.412503
+67.543370
+0.130867
+✓ Sucesso - 2 processos, 3 threads
+---
+Execução 20 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.611675
+67.744445
+0.132770
+✓ Sucesso - 2 processos, 3 threads
+---
+
+==========================================
+MPI: 6 processos, OpenMP: 1 threads/processo
+Distribuição: 3 processos por nó
+Total de threads por nó: 3
+Total de threads totais: 6
+==========================================
+
+--- Arquivo: 2.5K ---
+Execução 1 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/2.5K.txt
+1.263920
+1.420887
+0.156967
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 2 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/2.5K.txt
+1.237352
+1.519208
+0.281856
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 3 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/2.5K.txt
+1.178380
+1.328589
+0.150209
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 4 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/2.5K.txt
+1.224682
+1.378058
+0.153377
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 5 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/2.5K.txt
+1.231435
+1.634190
+0.402755
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 6 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/2.5K.txt
+1.155623
+1.439484
+0.283862
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 7 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/2.5K.txt
+1.244261
+1.526533
+0.282271
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 8 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/2.5K.txt
+1.239231
+1.521403
+0.282172
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 9 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/2.5K.txt
+1.180994
+1.739583
+0.558589
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 10 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/2.5K.txt
+1.269301
+1.570579
+0.301278
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 11 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/2.5K.txt
+1.229419
+1.535235
+0.305816
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 12 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/2.5K.txt
+1.187687
+1.341312
+0.153625
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 13 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/2.5K.txt
+1.060557
+1.538738
+0.478181
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 14 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/2.5K.txt
+1.267942
+1.415957
+0.148015
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 15 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/2.5K.txt
+1.265969
+1.638777
+0.372808
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 16 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/2.5K.txt
+1.215088
+1.497340
+0.282252
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 17 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/2.5K.txt
+1.249160
+1.406586
+0.157426
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 18 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/2.5K.txt
+1.238130
+1.394747
+0.156617
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 19 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/2.5K.txt
+1.252396
+1.405489
+0.153094
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 20 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/2.5K.txt
+1.225256
+1.378583
+0.153327
+✓ Sucesso - 6 processos, 1 threads
+---
+
+--- Arquivo: 5K ---
+Execução 1 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/5K.txt
+4.899979
+5.296433
+0.396454
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 2 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/5K.txt
+4.871815
+5.513179
+0.641364
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 3 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/5K.txt
+4.840557
+5.644504
+0.803946
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 4 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/5K.txt
+4.957298
+5.377063
+0.419765
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 5 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/5K.txt
+4.881028
+5.564642
+0.683613
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 6 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/5K.txt
+4.820526
+5.349560
+0.529034
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 7 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/5K.txt
+4.863926
+5.404413
+0.540488
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 8 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/5K.txt
+4.937084
+5.610980
+0.673896
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 9 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/5K.txt
+4.532211
+5.077832
+0.545621
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 10 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/5K.txt
+4.884247
+5.272179
+0.387933
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 11 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/5K.txt
+4.938750
+5.632668
+0.693918
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 12 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/5K.txt
+4.835894
+5.359312
+0.523417
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 13 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/5K.txt
+4.892466
+5.636386
+0.743920
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 14 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/5K.txt
+4.962893
+5.382830
+0.419937
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 15 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/5K.txt
+4.558029
+4.975601
+0.417571
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 16 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/5K.txt
+4.826458
+5.223669
+0.397211
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 17 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/5K.txt
+4.741920
+5.423695
+0.681775
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 18 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/5K.txt
+4.442003
+5.123723
+0.681719
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 19 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/5K.txt
+4.968740
+5.635088
+0.666347
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 20 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/5K.txt
+4.892584
+5.433518
+0.540935
+✓ Sucesso - 6 processos, 1 threads
+---
+
+--- Arquivo: 10K ---
+Execução 1 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/10K.txt
+19.294255
+20.261078
+0.966823
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 2 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/10K.txt
+17.807390
+18.965004
+1.157614
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 3 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/10K.txt
+19.287713
+20.450328
+1.162615
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 4 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/10K.txt
+17.794621
+18.906811
+1.112190
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 5 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/10K.txt
+19.775553
+20.727034
+0.951481
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 6 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/10K.txt
+19.257851
+20.228756
+0.970905
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 7 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/10K.txt
+17.929863
+19.025626
+1.095763
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 8 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/10K.txt
+19.326524
+20.745885
+1.419361
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 9 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/10K.txt
+17.737269
+18.713114
+0.975845
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 10 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/10K.txt
+17.827129
+19.161835
+1.334706
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 11 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/10K.txt
+19.244220
+20.189943
+0.945723
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 12 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/10K.txt
+19.058873
+20.401285
+1.342412
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 13 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/10K.txt
+17.887957
+18.711373
+0.823416
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 14 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/10K.txt
+19.564804
+20.513631
+0.948827
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 15 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/10K.txt
+19.483466
+20.822184
+1.338717
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 16 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/10K.txt
+19.362017
+20.529006
+1.166988
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 17 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/10K.txt
+19.352953
+20.547284
+1.194330
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 18 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/10K.txt
+19.418010
+20.410934
+0.992924
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 19 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/10K.txt
+19.210105
+20.167456
+0.957351
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 20 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/10K.txt
+19.420558
+20.630289
+1.209731
+✓ Sucesso - 6 processos, 1 threads
+---
+
+--- Arquivo: 20K ---
+Execução 1 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/20K.txt
+79.632786
+82.121544
+2.488758
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 2 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/20K.txt
+79.899300
+82.031554
+2.132254
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 3 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/20K.txt
+78.728971
+81.144749
+2.415778
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 4 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/20K.txt
+80.330142
+82.581505
+2.251363
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 5 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/20K.txt
+80.330797
+82.468000
+2.137202
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 6 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/20K.txt
+79.735501
+82.222985
+2.487484
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 7 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/20K.txt
+79.449695
+81.948031
+2.498336
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 8 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/20K.txt
+74.516934
+76.874663
+2.357729
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 9 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/20K.txt
+79.869131
+81.805118
+1.935987
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 10 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/20K.txt
+80.533156
+82.890043
+2.356888
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 11 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/20K.txt
+81.530264
+83.969270
+2.439006
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 12 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/20K.txt
+80.363170
+82.603803
+2.240633
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 13 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/20K.txt
+79.973844
+82.445085
+2.471241
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 14 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/20K.txt
+80.049562
+82.521402
+2.471840
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 15 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/20K.txt
+80.128379
+82.858318
+2.729939
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 16 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/20K.txt
+80.003153
+82.256745
+2.253592
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 17 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/20K.txt
+80.032066
+82.645953
+2.613887
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 18 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/20K.txt
+79.767736
+82.040452
+2.272715
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 19 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/20K.txt
+80.399011
+82.591332
+2.192321
+✓ Sucesso - 6 processos, 1 threads
+---
+Execução 20 de 20:
+Comando: mpirun -np 6 --map-by ppr:3:node ./ssp < input/20K.txt
+79.437147
+81.803965
+2.366818
+✓ Sucesso - 6 processos, 1 threads
+---
+
+==========================================
+MPI: 2 processos, OpenMP: 2 threads/processo
+Distribuição: 1 processos por nó
+Total de threads por nó: 2
+Total de threads totais: 4
+==========================================
+
+--- Arquivo: 2.5K ---
+Execução 1 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.051509
+1.083347
+0.031838
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 2 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.061007
+1.093017
+0.032011
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 3 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.046236
+1.078143
+0.031908
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 4 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.050081
+1.081483
+0.031402
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 5 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.047821
+1.078971
+0.031150
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 6 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.046094
+1.077880
+0.031785
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 7 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.046832
+1.078135
+0.031302
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 8 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.053399
+1.085042
+0.031643
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 9 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.047724
+1.079309
+0.031585
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 10 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.049877
+1.081560
+0.031683
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 11 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.033503
+1.065107
+0.031603
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 12 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.043980
+1.075517
+0.031538
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 13 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.043234
+1.075006
+0.031772
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 14 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.060064
+1.093038
+0.032974
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 15 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.042859
+1.074255
+0.031396
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 16 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.049971
+1.081150
+0.031179
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 17 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.037775
+1.069699
+0.031924
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 18 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.053552
+1.084986
+0.031434
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 19 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.045044
+1.076447
+0.031402
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 20 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.054386
+1.085794
+0.031408
+✓ Sucesso - 2 processos, 2 threads
+---
+
+--- Arquivo: 5K ---
+Execução 1 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.146867
+4.189208
+0.042341
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 2 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.170132
+4.213131
+0.042999
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 3 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.167482
+4.210238
+0.042756
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 4 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.137330
+4.179899
+0.042569
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 5 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.166820
+4.209620
+0.042800
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 6 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.155207
+4.198225
+0.043018
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 7 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.157234
+4.200076
+0.042842
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 8 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.149410
+4.192166
+0.042756
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 9 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.221507
+4.264066
+0.042560
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 10 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.156589
+4.221496
+0.064907
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 11 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.183312
+4.226139
+0.042826
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 12 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.152212
+4.194779
+0.042567
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 13 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.158374
+4.200997
+0.042623
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 14 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.158981
+4.201730
+0.042749
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 15 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.158529
+4.201472
+0.042943
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 16 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.172047
+4.215225
+0.043178
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 17 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.150183
+4.193373
+0.043190
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 18 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.173576
+4.216383
+0.042806
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 19 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.157917
+4.200655
+0.042738
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 20 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.170203
+4.213379
+0.043175
+✓ Sucesso - 2 processos, 2 threads
+---
+
+--- Arquivo: 10K ---
+Execução 1 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.391172
+16.465993
+0.074821
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 2 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.411139
+16.485834
+0.074695
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 3 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.378885
+16.453758
+0.074872
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 4 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.413071
+16.489957
+0.076886
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 5 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.387085
+16.463465
+0.076380
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 6 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.398071
+16.473824
+0.075753
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 7 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.405229
+16.480751
+0.075522
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 8 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.418584
+16.493062
+0.074478
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 9 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.367211
+16.442061
+0.074850
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 10 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.405427
+16.479432
+0.074006
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 11 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.429009
+16.504125
+0.075115
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 12 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.397977
+16.472636
+0.074658
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 13 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.383531
+16.456675
+0.073144
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 14 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.394371
+16.471177
+0.076807
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 15 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.352122
+16.426989
+0.074867
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 16 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.426607
+16.501301
+0.074694
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 17 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.370360
+16.458018
+0.087658
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 18 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.357362
+16.432305
+0.074942
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 19 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.350198
+16.425305
+0.075107
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 20 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.396930
+16.472428
+0.075498
+✓ Sucesso - 2 processos, 2 threads
+---
+
+--- Arquivo: 20K ---
+Execução 1 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.349121
+67.478457
+0.129337
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 2 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.444664
+67.575578
+0.130914
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 3 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.462951
+67.596098
+0.133146
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 4 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.750683
+67.880176
+0.129493
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 5 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.487219
+67.616866
+0.129647
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 6 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.466520
+67.600366
+0.133847
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 7 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.437104
+67.567402
+0.130298
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 8 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.250772
+67.380261
+0.129488
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 9 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.447625
+67.578777
+0.131152
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 10 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.451789
+67.581911
+0.130123
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 11 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.394720
+67.526326
+0.131605
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 12 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.392512
+67.522253
+0.129741
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 13 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.442778
+67.571783
+0.129005
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 14 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.441744
+67.575935
+0.134191
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 15 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.322457
+67.452711
+0.130254
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 16 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.272434
+67.403246
+0.130812
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 17 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.350549
+67.480760
+0.130211
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 18 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.298786
+67.429253
+0.130467
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 19 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.631977
+67.763914
+0.131937
+✓ Sucesso - 2 processos, 2 threads
+---
+Execução 20 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.422706
+67.552371
+0.129664
+✓ Sucesso - 2 processos, 2 threads
+---
+
+==========================================
+MPI: 4 processos, OpenMP: 1 threads/processo
+Distribuição: 2 processos por nó
+Total de threads por nó: 2
+Total de threads totais: 4
+==========================================
+
+--- Arquivo: 2.5K ---
+Execução 1 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/2.5K.txt
+1.194556
+1.233420
+0.038863
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 2 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/2.5K.txt
+1.194198
+1.233068
+0.038870
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 3 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/2.5K.txt
+1.194155
+1.232498
+0.038342
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 4 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/2.5K.txt
+1.192023
+1.230658
+0.038635
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 5 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/2.5K.txt
+1.201576
+1.239844
+0.038268
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 6 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/2.5K.txt
+1.195845
+1.235348
+0.039503
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 7 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/2.5K.txt
+1.211203
+1.249698
+0.038495
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 8 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/2.5K.txt
+1.190415
+1.229612
+0.039196
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 9 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/2.5K.txt
+1.199987
+1.238509
+0.038522
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 10 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/2.5K.txt
+1.199017
+1.237900
+0.038882
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 11 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/2.5K.txt
+1.195815
+1.235260
+0.039445
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 12 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/2.5K.txt
+1.202947
+1.241371
+0.038424
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 13 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/2.5K.txt
+1.195251
+1.234450
+0.039198
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 14 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/2.5K.txt
+1.198046
+1.236503
+0.038456
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 15 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/2.5K.txt
+1.202491
+1.241155
+0.038664
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 16 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/2.5K.txt
+1.187172
+1.225990
+0.038818
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 17 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/2.5K.txt
+1.182955
+1.221415
+0.038460
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 18 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/2.5K.txt
+1.203854
+1.242075
+0.038221
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 19 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/2.5K.txt
+1.203107
+1.242574
+0.039466
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 20 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/2.5K.txt
+1.203057
+1.242656
+0.039599
+✓ Sucesso - 4 processos, 1 threads
+---
+
+--- Arquivo: 5K ---
+Execução 1 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/5K.txt
+4.934190
+4.991329
+0.057139
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 2 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/5K.txt
+4.786140
+4.843837
+0.057697
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 3 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/5K.txt
+4.825090
+4.882003
+0.056913
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 4 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/5K.txt
+4.820005
+4.878109
+0.058104
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 5 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/5K.txt
+4.786109
+4.843194
+0.057085
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 6 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/5K.txt
+4.819608
+4.875883
+0.056275
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 7 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/5K.txt
+4.832246
+4.890116
+0.057870
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 8 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/5K.txt
+4.774635
+4.829331
+0.054696
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 9 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/5K.txt
+4.788198
+4.844246
+0.056048
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 10 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/5K.txt
+4.804584
+4.861300
+0.056716
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 11 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/5K.txt
+4.857733
+4.914308
+0.056575
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 12 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/5K.txt
+4.765675
+4.822332
+0.056657
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 13 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/5K.txt
+4.836002
+4.892954
+0.056952
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 14 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/5K.txt
+4.799656
+4.857085
+0.057428
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 15 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/5K.txt
+4.925401
+4.982048
+0.056646
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 16 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/5K.txt
+4.769974
+4.827138
+0.057164
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 17 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/5K.txt
+4.836967
+4.893727
+0.056760
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 18 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/5K.txt
+4.807809
+4.863506
+0.055697
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 19 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/5K.txt
+4.812394
+4.869993
+0.057600
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 20 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/5K.txt
+4.809471
+4.865991
+0.056519
+✓ Sucesso - 4 processos, 1 threads
+---
+
+--- Arquivo: 10K ---
+Execução 1 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/10K.txt
+19.117465
+19.222311
+0.104847
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 2 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/10K.txt
+19.275152
+19.377797
+0.102644
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 3 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/10K.txt
+19.092386
+19.194991
+0.102605
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 4 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/10K.txt
+19.493379
+19.597184
+0.103804
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 5 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/10K.txt
+19.178173
+19.281809
+0.103635
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 6 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/10K.txt
+19.115126
+19.218613
+0.103488
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 7 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/10K.txt
+16.218409
+16.320893
+0.102484
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 8 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/10K.txt
+19.099791
+19.203661
+0.103870
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 9 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/10K.txt
+19.098597
+19.202752
+0.104155
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 10 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/10K.txt
+18.866188
+18.969962
+0.103774
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 11 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/10K.txt
+19.243111
+19.346720
+0.103609
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 12 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/10K.txt
+19.074526
+19.173916
+0.099390
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 13 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/10K.txt
+18.889739
+18.992915
+0.103176
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 14 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/10K.txt
+19.083309
+19.187317
+0.104008
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 15 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/10K.txt
+19.111536
+19.216031
+0.104495
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 16 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/10K.txt
+19.109011
+19.212874
+0.103863
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 17 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/10K.txt
+19.226515
+19.329796
+0.103282
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 18 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/10K.txt
+19.520960
+19.625312
+0.104352
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 19 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/10K.txt
+19.124145
+19.229299
+0.105154
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 20 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/10K.txt
+19.085630
+19.190456
+0.104826
+✓ Sucesso - 4 processos, 1 threads
+---
+
+--- Arquivo: 20K ---
+Execução 1 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/20K.txt
+78.606178
+78.792107
+0.185929
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 2 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/20K.txt
+79.211708
+79.399507
+0.187800
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 3 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/20K.txt
+78.646195
+78.831246
+0.185051
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 4 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/20K.txt
+78.488879
+78.677503
+0.188624
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 5 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/20K.txt
+78.609520
+78.795763
+0.186243
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 6 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/20K.txt
+78.511461
+78.699581
+0.188120
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 7 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/20K.txt
+79.227429
+79.415066
+0.187636
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 8 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/20K.txt
+82.902849
+83.096557
+0.193708
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 9 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/20K.txt
+78.446525
+78.636681
+0.190157
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 10 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/20K.txt
+78.572806
+78.759260
+0.186454
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 11 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/20K.txt
+78.624047
+78.811198
+0.187151
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 12 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/20K.txt
+79.122274
+79.306996
+0.184721
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 13 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/20K.txt
+78.563345
+78.751373
+0.188028
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 14 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/20K.txt
+78.621336
+78.808121
+0.186785
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 15 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/20K.txt
+80.276602
+80.464108
+0.187505
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 16 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/20K.txt
+78.660626
+78.847711
+0.187085
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 17 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/20K.txt
+78.770794
+78.960930
+0.190136
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 18 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/20K.txt
+78.531911
+78.719133
+0.187221
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 19 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/20K.txt
+78.687471
+78.875676
+0.188205
+✓ Sucesso - 4 processos, 1 threads
+---
+Execução 20 de 20:
+Comando: mpirun -np 4 --map-by ppr:2:node ./ssp < input/20K.txt
+78.658121
+78.845370
+0.187249
+✓ Sucesso - 4 processos, 1 threads
+---
+
+==========================================
+MPI: 2 processos, OpenMP: 1 threads/processo
+Distribuição: 1 processos por nó
+Total de threads por nó: 1
+Total de threads totais: 2
+==========================================
+
+--- Arquivo: 2.5K ---
+Execução 1 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.022634
+1.054680
+0.032047
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 2 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.014538
+1.046482
+0.031945
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 3 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.026404
+1.057731
+0.031326
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 4 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.021666
+1.053518
+0.031852
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 5 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.032223
+1.063701
+0.031479
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 6 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.015977
+1.047462
+0.031485
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 7 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.026253
+1.057931
+0.031678
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 8 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.023215
+1.054781
+0.031566
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 9 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.019411
+1.051016
+0.031605
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 10 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.030949
+1.062621
+0.031672
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 11 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.027256
+1.059004
+0.031748
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 12 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.012478
+1.044188
+0.031710
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 13 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.004367
+1.036142
+0.031775
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 14 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.024018
+1.055650
+0.031632
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 15 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.017298
+1.048926
+0.031628
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 16 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.026092
+1.057764
+0.031672
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 17 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.050539
+1.082098
+0.031559
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 18 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.017832
+1.049390
+0.031558
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 19 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.016193
+1.047854
+0.031661
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 20 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/2.5K.txt
+1.027581
+1.059534
+0.031954
+✓ Sucesso - 2 processos, 1 threads
+---
+
+--- Arquivo: 5K ---
+Execução 1 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.142116
+4.185331
+0.043215
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 2 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.106779
+4.149568
+0.042790
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 3 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.209541
+4.252055
+0.042514
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 4 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.108993
+4.150292
+0.041300
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 5 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.127729
+4.170269
+0.042540
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 6 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.116526
+4.159146
+0.042620
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 7 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.105450
+4.147818
+0.042368
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 8 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.124684
+4.167567
+0.042883
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 9 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.108391
+4.151622
+0.043231
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 10 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.148264
+4.191120
+0.042856
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 11 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.119410
+4.162385
+0.042975
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 12 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.104909
+4.148291
+0.043383
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 13 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.123377
+4.166312
+0.042935
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 14 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.125047
+4.167522
+0.042475
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 15 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.142762
+4.184883
+0.042121
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 16 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.116487
+4.159399
+0.042912
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 17 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.141717
+4.184397
+0.042680
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 18 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.082762
+4.125694
+0.042932
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 19 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.110918
+4.153947
+0.043029
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 20 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/5K.txt
+4.119161
+4.161643
+0.042482
+✓ Sucesso - 2 processos, 1 threads
+---
+
+--- Arquivo: 10K ---
+Execução 1 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.356099
+16.430368
+0.074269
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 2 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.332260
+16.406774
+0.074514
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 3 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.343332
+16.418369
+0.075038
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 4 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.354825
+16.431794
+0.076969
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 5 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.404000
+16.481579
+0.077579
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 6 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.421839
+16.496762
+0.074923
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 7 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.464205
+16.540642
+0.076437
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 8 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.351844
+16.427069
+0.075225
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 9 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.456543
+16.533840
+0.077297
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 10 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.445773
+16.520322
+0.074549
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 11 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.380923
+16.456406
+0.075483
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 12 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.366146
+16.441279
+0.075133
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 13 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.365156
+16.440260
+0.075104
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 14 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.385431
+16.460312
+0.074881
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 15 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.312284
+16.387604
+0.075320
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 16 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.285959
+16.360676
+0.074717
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 17 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.421828
+16.491024
+0.069197
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 18 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.407512
+16.484140
+0.076628
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 19 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.389668
+16.463904
+0.074236
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 20 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/10K.txt
+16.332954
+16.408153
+0.075199
+✓ Sucesso - 2 processos, 1 threads
+---
+
+--- Arquivo: 20K ---
+Execução 1 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.831346
+67.960355
+0.129008
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 2 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+68.106205
+68.233969
+0.127765
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 3 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+68.031214
+68.164747
+0.133533
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 4 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.902754
+68.031799
+0.129045
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 5 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.857312
+67.987874
+0.130562
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 6 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+68.162064
+68.293917
+0.131854
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 7 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.932776
+68.062333
+0.129556
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 8 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+68.022445
+68.157477
+0.135032
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 9 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.853109
+67.983748
+0.130639
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 10 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.893422
+68.024135
+0.130712
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 11 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.978172
+68.111082
+0.132910
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 12 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.960989
+68.095331
+0.134342
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 13 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.910095
+68.041578
+0.131482
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 14 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.920535
+68.055782
+0.135247
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 15 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.896942
+68.028068
+0.131126
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 16 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.963161
+68.092252
+0.129091
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 17 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+68.017646
+68.148408
+0.130762
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 18 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+67.844265
+67.975275
+0.131010
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 19 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+68.259478
+68.390331
+0.130853
+✓ Sucesso - 2 processos, 1 threads
+---
+Execução 20 de 20:
+Comando: mpirun -np 2 --map-by ppr:1:node ./ssp < input/20K.txt
+68.067556
+68.197227
+0.129671
+✓ Sucesso - 2 processos, 1 threads
+---
+
+Fim: Sun Nov 23 21:57:19 UTC 2025
+=== TODOS OS TESTES CONCLUÍDOS ===
