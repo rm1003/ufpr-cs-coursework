@@ -1,4 +1,4 @@
-# UFPR Coursework
+# UFPR Computer Science Coursework
 
 A consolidated repository containing projects, assignments, and study materials from my Computer Science coursework at **Universidade Federal do Paraná (UFPR)**.
 
