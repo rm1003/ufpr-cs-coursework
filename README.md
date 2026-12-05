@@ -33,9 +33,7 @@ ufpr-coursework/
 │   ├── hamming-code/
 │   └── treasure-hunt/
 ├── distributed-systems/
-│   ├── include/
-│   ├── src/
-│   └── tasks/
+│ 
 ├── introduction-to-programming/
 │   ├── csv-reader/
 │   └── street-fighter/
